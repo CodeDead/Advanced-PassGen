@@ -2401,105 +2401,105 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tauri-apps/api@npm:^2.12.0, @tauri-apps/api@npm:^2.12.5":
-  version: 2.12.5
-  resolution: "@tauri-apps/api@npm:2.12.5"
-  checksum: 10c0/fa35056017c27d1812b246590f09a81b0dde097aa4062c5978f44bcce82363e9e4b7b35c18524d29d96ab63f87a77504d1ef1b851ed7ffd3241bfff27686c1c7
+"@tauri-apps/api@npm:^2.12.0, @tauri-apps/api@npm:^2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/api@npm:2.13.0"
+  checksum: 10c0/b2ce957e5b69a7a1731cab7f0324107a1316352a8e120d1032016e87036ef4da3f7ced0eeb4c18d28b38b2100881494c89676159beba85210d445bf354ef2ad3
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-darwin-arm64@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-darwin-arm64@npm:2.12.6"
+"@tauri-apps/cli-darwin-arm64@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-darwin-arm64@npm:2.13.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-darwin-x64@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-darwin-x64@npm:2.12.6"
+"@tauri-apps/cli-darwin-x64@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-darwin-x64@npm:2.13.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-linux-arm-gnueabihf@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-linux-arm-gnueabihf@npm:2.12.6"
+"@tauri-apps/cli-linux-arm-gnueabihf@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-linux-arm-gnueabihf@npm:2.13.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-linux-arm64-gnu@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-linux-arm64-gnu@npm:2.12.6"
+"@tauri-apps/cli-linux-arm64-gnu@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-linux-arm64-gnu@npm:2.13.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-linux-arm64-musl@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-linux-arm64-musl@npm:2.12.6"
+"@tauri-apps/cli-linux-arm64-musl@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-linux-arm64-musl@npm:2.13.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-linux-riscv64-gnu@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-linux-riscv64-gnu@npm:2.12.6"
+"@tauri-apps/cli-linux-riscv64-gnu@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-linux-riscv64-gnu@npm:2.13.0"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-linux-x64-gnu@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-linux-x64-gnu@npm:2.12.6"
+"@tauri-apps/cli-linux-x64-gnu@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-linux-x64-gnu@npm:2.13.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-linux-x64-musl@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-linux-x64-musl@npm:2.12.6"
+"@tauri-apps/cli-linux-x64-musl@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-linux-x64-musl@npm:2.13.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-win32-arm64-msvc@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-win32-arm64-msvc@npm:2.12.6"
+"@tauri-apps/cli-win32-arm64-msvc@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-win32-arm64-msvc@npm:2.13.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-win32-ia32-msvc@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-win32-ia32-msvc@npm:2.12.6"
+"@tauri-apps/cli-win32-ia32-msvc@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-win32-ia32-msvc@npm:2.13.0"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli-win32-x64-msvc@npm:2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli-win32-x64-msvc@npm:2.12.6"
+"@tauri-apps/cli-win32-x64-msvc@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli-win32-x64-msvc@npm:2.13.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@tauri-apps/cli@npm:^2.12.6":
-  version: 2.12.6
-  resolution: "@tauri-apps/cli@npm:2.12.6"
+"@tauri-apps/cli@npm:^2.13.0":
+  version: 2.13.0
+  resolution: "@tauri-apps/cli@npm:2.13.0"
   dependencies:
-    "@tauri-apps/cli-darwin-arm64": "npm:2.12.6"
-    "@tauri-apps/cli-darwin-x64": "npm:2.12.6"
-    "@tauri-apps/cli-linux-arm-gnueabihf": "npm:2.12.6"
-    "@tauri-apps/cli-linux-arm64-gnu": "npm:2.12.6"
-    "@tauri-apps/cli-linux-arm64-musl": "npm:2.12.6"
-    "@tauri-apps/cli-linux-riscv64-gnu": "npm:2.12.6"
-    "@tauri-apps/cli-linux-x64-gnu": "npm:2.12.6"
-    "@tauri-apps/cli-linux-x64-musl": "npm:2.12.6"
-    "@tauri-apps/cli-win32-arm64-msvc": "npm:2.12.6"
-    "@tauri-apps/cli-win32-ia32-msvc": "npm:2.12.6"
-    "@tauri-apps/cli-win32-x64-msvc": "npm:2.12.6"
+    "@tauri-apps/cli-darwin-arm64": "npm:2.13.0"
+    "@tauri-apps/cli-darwin-x64": "npm:2.13.0"
+    "@tauri-apps/cli-linux-arm-gnueabihf": "npm:2.13.0"
+    "@tauri-apps/cli-linux-arm64-gnu": "npm:2.13.0"
+    "@tauri-apps/cli-linux-arm64-musl": "npm:2.13.0"
+    "@tauri-apps/cli-linux-riscv64-gnu": "npm:2.13.0"
+    "@tauri-apps/cli-linux-x64-gnu": "npm:2.13.0"
+    "@tauri-apps/cli-linux-x64-musl": "npm:2.13.0"
+    "@tauri-apps/cli-win32-arm64-msvc": "npm:2.13.0"
+    "@tauri-apps/cli-win32-ia32-msvc": "npm:2.13.0"
+    "@tauri-apps/cli-win32-x64-msvc": "npm:2.13.0"
   dependenciesMeta:
     "@tauri-apps/cli-darwin-arm64":
       optional: true
@@ -2525,7 +2525,7 @@ __metadata:
       optional: true
   bin:
     tauri: tauri.js
-  checksum: 10c0/7829eae7aef719e571042a8a74e463fe0f21e10a5293cd1bd04a7a96502cab4ff1191240115bfde952522d107cd7363d8df74699f50d8f577c1eb58ea5f5d72a
+  checksum: 10c0/13dc4154ce89728cd1ddbf3d2422cf1796633d803d6d3a674a0b3eb07a819633d4ca7902dfee5d0f0f8329c12455c3980e2a3ff58822abd8935d8ba225a0cbc0
   languageName: node
   linkType: hard
 
@@ -2969,8 +2969,8 @@ __metadata:
     "@mui/system": "npm:^9.6.0"
     "@mui/x-data-grid": "npm:^9.18.0"
     "@nabla/vite-plugin-eslint": "npm:^3.0.1"
-    "@tauri-apps/api": "npm:^2.12.5"
-    "@tauri-apps/cli": "npm:^2.12.6"
+    "@tauri-apps/api": "npm:^2.13.0"
+    "@tauri-apps/cli": "npm:^2.13.0"
     "@tauri-apps/plugin-clipboard-manager": "npm:^2.5.0"
     "@tauri-apps/plugin-dialog": "npm:^2.8.4"
     "@tauri-apps/plugin-os": "npm:^2.4.0"
@@ -3292,11 +3292,11 @@ __metadata:
   linkType: hard
 
 "baseline-browser-mapping@npm:^2.11.37":
-  version: 2.11.40
-  resolution: "baseline-browser-mapping@npm:2.11.40"
+  version: 2.11.41
+  resolution: "baseline-browser-mapping@npm:2.11.41"
   bin:
     baseline-browser-mapping: dist/cli.cjs
-  checksum: 10c0/3b4a06351ae190e49d8544f77892b59293ab00c1c48e50c15ecc25bb1ec9ecc6290f26c32b0ba7a5e03f06f14e41b3a4e13fb84ad501d08d59f1afcddb2cb1de
+  checksum: 10c0/1106ca5d3888d57b2fe11848c262176993e14015e589a9a3cf3e5f015c921cca4e15d773a03876f497e02ad85085bc4507ecce38569c073f438c121e7eb1208f
   languageName: node
   linkType: hard
 
@@ -3311,11 +3311,11 @@ __metadata:
   linkType: hard
 
 "brace-expansion@npm:^5.0.12":
-  version: 5.1.0
-  resolution: "brace-expansion@npm:5.1.0"
+  version: 5.1.2
+  resolution: "brace-expansion@npm:5.1.2"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10c0/e45471e38321aa12dd38c4e76ffd065efe1056b053ce6035922742351aa836666a71deca248d0bb875d3d135ca0f77588101370a629b56803e8b6495acc4f251
+  checksum: 10c0/1384303638781c6a5eb3c8a7201a05e9539505792a48ec89c946b88870b7eb758c4ce26e7b5c6ae258df8b3fad5832e2ff541630931b980c3a0d9bb742962be4
   languageName: node
   linkType: hard
 
@@ -3403,9 +3403,9 @@ __metadata:
   linkType: hard
 
 "caniuse-lite@npm:^1.0.30001826":
-  version: 1.0.30001828
-  resolution: "caniuse-lite@npm:1.0.30001828"
-  checksum: 10c0/502039ade9e280fdcd3362673f615587f4b363ab4a002f6a2c006979928ab3a79a16ea335b76757e3d07c30cefa4b0526b44182b498fe2c8dc52680706d4d960
+  version: 1.0.30001829
+  resolution: "caniuse-lite@npm:1.0.30001829"
+  checksum: 10c0/b852b9481faa8688b38eb1dbf89369a7888d2d45b331826c94dc24ed0d460a07bff0c0f6c4f6155bf4c3888ad00469471d2d8f47fb32c6072e569167fe39d1b8
   languageName: node
   linkType: hard
 
@@ -3538,13 +3538,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -4423,9 +4423,9 @@ __metadata:
   linkType: hard
 
 "flatted@npm:^3.4.2":
-  version: 3.4.4
-  resolution: "flatted@npm:3.4.4"
-  checksum: 10c0/a3a52a88ea5a4c333e5a1f097dcd87a037fa31c236a77cf46222c2aa4036ef895ab9bc76138a66d9dc22bdb3652128f9598cd26e7439561bf19f67276e2bc37e
+  version: 3.5.0
+  resolution: "flatted@npm:3.5.0"
+  checksum: 10c0/a8be1541f68af0523303ecee3e9c2ed4134377672a6d0a845f8185822913a576b1b75a1d14360b3ba5eace6b4e771c76c75c8a923e64b394da9144518c97f22d
   languageName: node
   linkType: hard
 
@@ -5910,16 +5910,16 @@ __metadata:
   linkType: hard
 
 "regexpu-core@npm:^6.5.4":
-  version: 6.5.4
-  resolution: "regexpu-core@npm:6.5.4"
+  version: 6.5.5
+  resolution: "regexpu-core@npm:6.5.5"
   dependencies:
     regenerate: "npm:^1.5.0"
     regenerate-unicode-properties: "npm:^10.3.0"
     regjsgen: "npm:^0.8.0"
-    regjsparser: "npm:^0.14.0"
+    regjsparser: "npm:^1.0.1"
     unicode-match-property-ecmascript: "npm:^2.0.0"
     unicode-match-property-value-ecmascript: "npm:^2.2.1"
-  checksum: 10c0/2b067efb3a25d8e01d75b3932ddaa6fdde499da76a30de880bdfffa9090d95ec0557a971f987c2b44be385ab861393fa5f6893087235210bf602d3d7c523f9a5
+  checksum: 10c0/d38e5bfe2a2844694478f7d7ffa69e68968a02a346dd6053d4273a48afee4f350a86485f63f3853eda31cca8254b7b0c12f5be7b65137463889a05c868e3202a
   languageName: node
   linkType: hard
 
@@ -5930,14 +5930,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"regjsparser@npm:^0.14.0":
-  version: 0.14.1
-  resolution: "regjsparser@npm:0.14.1"
+"regjsparser@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "regjsparser@npm:1.0.1"
   dependencies:
     jsesc: "npm:~3.1.0"
   bin:
     regjsparser: bin/parser
-  checksum: 10c0/92d6b4bb214657115214ebfe729b0b9f8cfde17e982487cd6d769541cda4ca01ee23d365aae99f80ef1491f5a4f408dd8e66f2f5f8df07eaa5b055924fcc69ec
+  checksum: 10c0/fad56e7a90a9013a627699b55dd18e3e95149214db2c5cae16eec852d0e274156aecbb60e6745e6a4c6c805f6f7516fe89c31fd7664261a074818954733dc152
   languageName: node
   linkType: hard
 
@@ -6284,9 +6284,9 @@ __metadata:
   linkType: hard
 
 "source-map-js@npm:^1.2.4":
-  version: 1.2.4
-  resolution: "source-map-js@npm:1.2.4"
-  checksum: 10c0/b0fb346b142e89a19fa3299a259d8c0dc66626321634c30df260b2e8a1d4c1e219a6a28e8d10617cc54e7816d94eff5c4edd96e208172e93efc2c6fd75b111c6
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
   languageName: node
   linkType: hard
 
@@ -6582,9 +6582,9 @@ __metadata:
   linkType: hard
 
 "undici@npm:^8.4.1":
-  version: 8.13.1
-  resolution: "undici@npm:8.13.1"
-  checksum: 10c0/ee202b4da4f4a663e723696c6d6f6f27f3424aaddd652ceccf1062beaddce171809445cbdbedc50dcd53f0119a1fe8ce20f7c5d320039e71915418dfc98b58a0
+  version: 8.14.0
+  resolution: "undici@npm:8.14.0"
+  checksum: 10c0/dac88ed300cffff8ed7ad14c7607668b89e87594dee4362a6d936b0764fad4ac63607a7b77b0f2758c66be6094aa3ce567f2162478f9fbf5ccf47b8f8e447e84
   languageName: node
   linkType: hard
 

@@ -11,7 +11,7 @@
     "@mui/material": "^9.6.0",
     "@mui/system": "^9.6.0",
     "@mui/x-data-grid": "^9.18.0",
-    "@tauri-apps/api": "^2.12.5",
+    "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-clipboard-manager": "^2.5.0",
     "@tauri-apps/plugin-dialog": "^2.8.4",
     "@tauri-apps/plugin-os": "^2.4.0",
@@ -39,7 +39,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@nabla/vite-plugin-eslint": "^3.0.1",
-    "@tauri-apps/cli": "^2.12.6",
+    "@tauri-apps/cli": "^2.13.0",
     "@vitejs/plugin-react": "^6.3.0",
     "eslint": "^10.16.0",
     "eslint-config-react-app": "^7.0.1",

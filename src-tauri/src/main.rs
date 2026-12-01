@@ -9,15 +9,6 @@ use unicode_segmentation::UnicodeSegmentation;
 
 type CommandResult<T> = Result<T, String>;
 
-#[cfg(target_os = "linux")]
-fn configure_linux_environment() {
-    // SAFETY: This runs during application startup before any threads are spawned
-    // and only sets a fixed process-wide environment variable needed on Linux.
-    unsafe {
-        std::env::set_var("__NV_DISABLE_EXPLICIT_SYNC", "1");
-    }
-}
-
 fn map_command_result<T, E>(result: Result<T, E>) -> CommandResult<T>
 where
     E: Display,
@@ -48,9 +39,6 @@ fn count_unique_passwords(min_length: usize, max_length: usize, grapheme_count: 
 }
 
 fn main() {
-    #[cfg(target_os = "linux")]
-    configure_linux_environment();
-
     tauri::Builder::default()
         .plugin(tauri_plugin_os::init())
         .plugin(tauri_plugin_clipboard_manager::init())
